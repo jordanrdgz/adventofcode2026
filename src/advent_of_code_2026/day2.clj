@@ -6,7 +6,7 @@
 (def waypoints-dist ["r" "v" "b" "g" "y" "o"])
 
 (defn get-input []
-  (-> (io/resource "inputs2026/day2.txt")
+  (-> (io/resource "inputs/day2.txt")
       slurp
       (str/split #"")))
 
